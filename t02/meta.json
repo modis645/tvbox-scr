@@ -1,0 +1,22 @@
+{
+  "owner": "modis645",
+  "repo": "tvbox-scr",
+  "branch": "main",
+  "prefix": "t02",
+  "mirror": "ghfast",
+  "sites": 100,
+  "valid": 115,
+  "mapped": 115,
+  "missing": 0,
+  "missing_sample": "",
+  "pool": 1726,
+  "pool_used": 1027,
+  "pc": 46,
+  "rejected": 791,
+  "snapshots": 107,
+  "dup": 15,
+  "fast": 18,
+  "jars": 13,
+  "spider": "jd93049ba6615.jar.png",
+  "generated": "Sun Dec 13 05:13:44 GMT+08:00 2026"
+}
