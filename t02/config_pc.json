@@ -175,7 +175,7 @@
   {
    "key": "up_mtzy.me",
    "name": "mtzy.me",
-   "api": "https://mtzy.me/api.php/provide/vod/\",",
+   "api": "https://mtzy.me/api.php/provide/vod/",
    "type": 1,
    "searchable": 1,
    "level": "B-slow",
@@ -418,7 +418,7 @@
   {
    "key": "up_www.lovedan.net",
    "name": "www.lovedan.net",
-   "api": "https://www.lovedan.net/api.php/provide/vod/\",",
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
    "type": 1,
    "searchable": 1,
    "level": "B-slow",
