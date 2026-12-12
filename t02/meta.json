@@ -5,8 +5,8 @@
   "prefix": "t02",
   "mirror": "ghfast",
   "sites": 101,
-  "valid": 115,
-  "mapped": 115,
+  "valid": 116,
+  "mapped": 116,
   "missing": 0,
   "missing_sample": "",
   "pool": 1726,
@@ -15,9 +15,9 @@
   "rejected": 791,
   "snapshots": 107,
   "dup": 15,
-  "allow": 1,
-  "fast": 18,
+  "allow": 0,
+  "fast": 19,
   "jars": 13,
   "spider": "jd93049ba6615.jar.png",
-  "generated": "Sun Dec 13 05:36:22 GMT+08:00 2026"
+  "generated": "Sun Dec 13 05:47:58 GMT+08:00 2026"
 }

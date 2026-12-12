@@ -4,6 +4,14 @@
  "spider": "https://ghfast.top/https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/jd93049ba6615.jar.png",
  "sites": [
   {
+   "key": "红果",
+   "name": "红果",
+   "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py",
+   "type": 3,
+   "level": "Y",
+   "ms": 812
+  },
+  {
    "key": "k0217",
    "name": "🏜┃潮流┃APP",
    "api": "csp_AppRJ",
@@ -1173,14 +1181,6 @@
    "type": 1,
    "level": "B-slow",
    "ms": 51300
-  },
-  {
-   "key": "红果",
-   "name": "红果",
-   "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py",
-   "type": 3,
-   "level": "P",
-   "ms": 999999
   }
  ],
  "lives": [],
