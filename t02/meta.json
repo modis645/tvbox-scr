@@ -4,7 +4,7 @@
   "branch": "main",
   "prefix": "t02",
   "mirror": "ghfast",
-  "sites": 100,
+  "sites": 101,
   "valid": 115,
   "mapped": 115,
   "missing": 0,
@@ -15,8 +15,9 @@
   "rejected": 791,
   "snapshots": 107,
   "dup": 15,
+  "allow": 1,
   "fast": 18,
   "jars": 13,
   "spider": "jd93049ba6615.jar.png",
-  "generated": "Sun Dec 13 05:27:43 GMT+08:00 2026"
+  "generated": "Sun Dec 13 05:36:22 GMT+08:00 2026"
 }

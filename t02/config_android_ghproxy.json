@@ -1173,6 +1173,14 @@
    "type": 1,
    "level": "B-slow",
    "ms": 51300
+  },
+  {
+   "key": "红果",
+   "name": "红果",
+   "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py",
+   "type": 3,
+   "level": "P",
+   "ms": 999999
   }
  ],
  "lives": [],
