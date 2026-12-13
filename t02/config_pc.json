@@ -3,6 +3,16 @@
  "wallpaper": "",
  "sites": [
   {
+   "key": "淘片资源",
+   "name": "❤淘片资源",
+   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "level": "B-mid",
+   "ms": 5821
+  },
+  {
    "key": "k0670",
    "name": "TV-CK资源",
    "api": "https://ckzy.me/api.php/provide/vod",
@@ -25,16 +35,6 @@
    "ms": 6770
   },
   {
-   "key": "天涯资源网",
-   "name": "天涯｜采集",
-   "api": "https://tyyszyapi.com/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-mid",
-   "ms": 6843
-  },
-  {
    "key": "cms_www_hongniuzy2_com",
    "name": "红牛资源",
    "api": "https://www.hongniuzy2.com/api.php/provide/vod",
@@ -43,48 +43,6 @@
    "quickSearch": 1,
    "level": "B-mid",
    "ms": 7014
-  },
-  {
-   "key": "最大采集",
-   "name": "最大｜采集",
-   "api": "https://zuida.xyz/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-mid",
-   "ms": 7633
-  },
-  {
-   "key": "h_1295451603",
-   "name": "采集",
-   "api": "https://api.wsyzy.net/api.php/provide/vod",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-mid",
-   "ms": 7677
-  },
-  {
-   "key": "h_671412053",
-   "name": "🌼金鹰┃资源🌼",
-   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-slow",
-   "ms": 8061
-  },
-  {
-   "key": "天涯采集",
-   "name": "影视 | 天涯",
-   "api": "http://tyyszy.com/api.php/provide/vod",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "level": "B-slow",
-   "ms": 8094
   },
   {
    "key": "k0671",
@@ -106,6 +64,18 @@
    "quickSearch": 1,
    "level": "B-slow",
    "ms": 8483
+  },
+  {
+   "key": "天涯采集",
+   "name": "影视 | 天涯",
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "playerType": 2,
+   "level": "B-slow",
+   "ms": 9625
   },
   {
    "key": "k0669",
@@ -141,27 +111,6 @@
    "ms": 10560
   },
   {
-   "key": "h_1876269253",
-   "name": "♻️闪电.云播",
-   "api": "http://sdzyapi.com/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-slow",
-   "ms": 10682
-  },
-  {
-   "key": "k0022",
-   "name": "🌼魔都┃影视🌼",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "level": "B-slow",
-   "ms": 10739
-  },
-  {
    "key": "k0010",
    "name": "优质 | 采集",
    "api": "https://api.yyzy-tv.vip/inc/apijson.php",
@@ -182,16 +131,6 @@
    "ms": 13336
   },
   {
-   "key": "丫丫资源网采集",
-   "name": "丫丫｜采集",
-   "api": "https://yayazy2.com/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-slow",
-   "ms": 13567
-  },
-  {
    "key": "cms_caiji_moduapi_cc",
    "name": "魔都资源",
    "api": "https://caiji.moduapi.cc/api.php/provide/vod",
@@ -200,26 +139,6 @@
    "quickSearch": 1,
    "level": "B-slow",
    "ms": 14146
-  },
-  {
-   "key": "360采集",
-   "name": "360｜采集",
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "level": "B-slow",
-   "ms": 14186
-  },
-  {
-   "key": "k0178",
-   "name": "烂大街！",
-   "api": "https://api.apibdzy.com/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "level": "B-slow",
-   "ms": 14326
   },
   {
    "key": "k0024",
@@ -231,18 +150,6 @@
    "filterable": 1,
    "level": "B-slow",
    "ms": 15540
-  },
-  {
-   "key": "csp_xml_闪电资源",
-   "name": "❤闪电资源",
-   "api": "https://sdzyapi.com/api.php/provide/vod/?ac=list",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "level": "B-slow",
-   "ms": 16055
   },
   {
    "key": "k0020",
@@ -266,13 +173,14 @@
    "ms": 16192
   },
   {
-   "key": "up_xkykmovie.com",
-   "name": "xkykmovie.com",
-   "api": "https://xkykmovie.com/api/maccms",
+   "key": "h_1876269253",
+   "name": "♻️闪电.云播",
+   "api": "http://sdzyapi.com/api.php/provide/vod/",
    "type": 1,
    "searchable": 1,
-   "level": "A-slow",
-   "ms": 17175
+   "quickSearch": 1,
+   "level": "B-slow",
+   "ms": 16451
   },
   {
    "key": "k0013",
@@ -286,14 +194,14 @@
    "ms": 17932
   },
   {
-   "key": "h_365812502",
-   "name": "🌼光速┃资源🌼",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "key": "丫丫资源网采集",
+   "name": "丫丫｜采集",
+   "api": "https://yayazy2.com/api.php/provide/vod/",
    "type": 1,
    "searchable": 1,
    "quickSearch": 1,
    "level": "B-slow",
-   "ms": 19012
+   "ms": 19218
   },
   {
    "key": "cms_lzizy3_com",
@@ -316,16 +224,6 @@
    "ms": 19471
   },
   {
-   "key": "橘猫影视",
-   "name": "橘猫影视(聚)",
-   "api": "http://www.zitv.cc/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-slow",
-   "ms": 19758
-  },
-  {
    "key": "大众影视",
    "name": "大众影视",
    "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
@@ -334,16 +232,6 @@
    "quickSearch": 1,
    "level": "B-slow",
    "ms": 20245
-  },
-  {
-   "key": "h_1520856240",
-   "name": "烂大街",
-   "api": "https://www.huyaapi.com/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-slow",
-   "ms": 21114
   },
   {
    "key": "cms_hong_hgyx_vip",
@@ -365,16 +253,6 @@
    "filterable": 1,
    "level": "B-slow",
    "ms": 24242
-  },
-  {
-   "key": "无尽资源网",
-   "name": "无尽｜采集",
-   "api": "https://api.wujinapi.net/api.php/provide/vod/",
-   "type": 1,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "B-slow",
-   "ms": 24350
   },
   {
    "key": "k0008",
@@ -406,6 +284,15 @@
    "ms": 26710
   },
   {
+   "key": "up_xkykmovie.com",
+   "name": "xkykmovie.com",
+   "api": "https://xkykmovie.com/api/maccms",
+   "type": 1,
+   "searchable": 1,
+   "level": "A-slow",
+   "ms": 27055
+  },
+  {
    "key": "cms_jinyingzy_com",
    "name": "金鹰点播",
    "api": "https://jinyingzy.com/api.php/provide/vod",
@@ -423,6 +310,16 @@
    "searchable": 1,
    "level": "B-slow",
    "ms": 30366
+  },
+  {
+   "key": "最大采集",
+   "name": "最大｜采集",
+   "api": "https://zuida.xyz/api.php/provide/vod/",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "level": "B-slow",
+   "ms": 30379
   },
   {
    "key": "cms_api_ffzyapi_com",
@@ -445,15 +342,14 @@
    "ms": 33601
   },
   {
-   "key": "咪咕",
-   "name": "小咕｜星源",
-   "api": "https://xy.183933.xyz/php/咪咕.php",
+   "key": "h_1295451603",
+   "name": "采集",
+   "api": "https://api.wsyzy.net/api.php/provide/vod",
    "type": 1,
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1,
-   "level": "A-slow",
-   "ms": 41868
+   "level": "B-slow",
+   "ms": 35794
   },
   {
    "key": "csp_xml_无尽",
@@ -465,7 +361,48 @@
    "filterable": 1,
    "playerType": 2,
    "level": "B-slow",
-   "ms": 48552
+   "ms": 37007
+  },
+  {
+   "key": "h_671412053",
+   "name": "🌼金鹰┃资源🌼",
+   "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "level": "B-slow",
+   "ms": 39113
+  },
+  {
+   "key": "k0178",
+   "name": "烂大街！",
+   "api": "https://api.apibdzy.com/api.php/provide/vod/",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "level": "B-slow",
+   "ms": 47660
+  },
+  {
+   "key": "h_365812502",
+   "name": "🌼光速┃资源🌼",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "level": "B-slow",
+   "ms": 48089
+  },
+  {
+   "key": "h_1520856240",
+   "name": "烂大街",
+   "api": "https://www.huyaapi.com/api.php/provide/vod/",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "level": "B-slow",
+   "ms": 48876
   },
   {
    "key": "d040",
@@ -474,6 +411,27 @@
    "type": 1,
    "level": "B-slow",
    "ms": 51300
+  },
+  {
+   "key": "橘猫影视",
+   "name": "橘猫影视(聚)",
+   "api": "http://www.zitv.cc/api.php/provide/vod/",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "level": "B-slow",
+   "ms": 53229
+  },
+  {
+   "key": "k0022",
+   "name": "🌼魔都┃影视🌼",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "type": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "level": "B-slow",
+   "ms": 58641
   }
  ],
  "lives": [],
