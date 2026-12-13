@@ -1,4 +1,4 @@
-# 有效站 101 个（按实测 ms 从快到慢），前置 t02
+# 有效站 213 个（按实测 ms 从快到慢），前置 t02
 ghfast.top（推荐）
 https://ghfast.top/https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/config_android_ghfast.json
 
