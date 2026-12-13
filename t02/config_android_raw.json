@@ -70,18 +70,6 @@
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/j1618827112.jar.png"
   },
   {
-   "key": "华数",
-   "name": "星华｜星源",
-   "api": "https://11405.kstore.space/xiaye/js/华数TV.py",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "level": "Y",
-   "ms": 71
-  },
-  {
    "key": "短剧｜聚合",
    "name": "聚合剧➋",
    "api": "http://nn.4688888.xyz/py/短剧聚合.py",
@@ -519,6 +507,17 @@
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/j1618827112.jar.png"
   },
   {
+   "key": "韩小圈",
+   "name": "韩小圈",
+   "api": "https://gitee.com/kevin0973/lc/raw/master/lib/%E9%9F%A9%E5%B0%8F%E5%9C%88.py",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "level": "Y",
+   "ms": 337
+  },
+  {
    "key": "七猫",
    "name": "七猫｜短剧",
    "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py",
@@ -751,6 +750,17 @@
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/jf2f74d72c02.jar.png"
   },
   {
+   "key": "枫叶影院PY",
+   "name": "枫叶影院",
+   "api": "https://gitee.com/kevin0973/lc/raw/master/lib/%E6%9E%AB%E5%8F%B6%E5%BD%B1%E9%99%A2.py",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "level": "Y",
+   "ms": 582
+  },
+  {
    "key": "红果",
    "name": "红果",
    "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py",
@@ -936,15 +946,6 @@
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/j1618827112.jar.png"
   },
   {
-   "key": "橘汁",
-   "name": "橘汁",
-   "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py",
-   "type": 3,
-   "level": "Y",
-   "ms": 1077,
-   "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/j1618827112.jar.png"
-  },
-  {
    "key": "py_guazi",
    "name": "💖分享瓜子",
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/PY/瓜子.py",
@@ -1098,19 +1099,6 @@
    "type": 3,
    "level": "Y",
    "ms": 1573,
-   "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/j1618827112.jar.png"
-  },
-  {
-   "key": "央视PY",
-   "name": "丨央视丨",
-   "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "level": "Y",
-   "ms": 1704,
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/j1618827112.jar.png"
   },
   {
@@ -1737,6 +1725,18 @@
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/jdffec63fb83.jar.png"
   },
   {
+   "key": "橘汁",
+   "name": "橘浆 | 免扫2K",
+   "api": "csp_AppJZ",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "level": "A-slow",
+   "ms": 12566,
+   "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/jd93049ba6615.jar.png"
+  },
+  {
    "key": "k0445",
    "name": "🎇爱看┃采集🎇",
    "api": "csp_WexikanbotGuard",
@@ -1870,6 +1870,16 @@
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/ja909ed2ce040.jar.png"
   },
   {
+   "key": "布布追剧",
+   "name": "布布追剧",
+   "api": "https://clun.top/py/bubuzhuiju.py",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "level": "Y",
+   "ms": 18658
+  },
+  {
    "key": "丫丫资源网采集",
    "name": "丫丫｜采集",
    "api": "https://yayazy2.com/api.php/provide/vod/",
@@ -1920,6 +1930,26 @@
    "level": "A-slow",
    "ms": 20859,
    "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/j0820e221d17.jar.png"
+  },
+  {
+   "key": "多多影视",
+   "name": "满满 | 免扫2K",
+   "api": "csp_YunDuo",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": {
+    "host": "https://323433ssdfd.top",
+    "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+    "aid": "com.web.player",
+    "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+    "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+    "sign": "ddtvf65f3a83d6d9ad6f"
+   },
+   "level": "A-slow",
+   "ms": 23029,
+   "jar": "https://raw.githubusercontent.com/modis645/tvbox-scr/main/t02/spiders/jd93049ba6615.jar.png"
   },
   {
    "key": "cms_hong_hgyx_vip",
