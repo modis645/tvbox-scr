@@ -16,18 +16,6 @@
    "ms": 47
   },
   {
-   "key": "边缘影视",
-   "name": "边缘｜影视",
-   "api": "http://47.96.82.41:5188/svip/py/边缘影视.py",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "playerType": 2,
-   "level": "Y",
-   "ms": 49
-  },
-  {
    "key": "qw",
    "name": "七味",
    "api": "https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py",
@@ -413,15 +401,6 @@
    "type": 3,
    "level": "Y",
    "ms": 227,
-   "jar": "/sdcard/spiders/j1618827112.jar"
-  },
-  {
-   "key": "布布",
-   "name": "🐷布布",
-   "api": "https://pan.szfx.top/down.php/254f42dd986cccf7bec7c7f069ef5346.py",
-   "type": 3,
-   "level": "Y",
-   "ms": 230,
    "jar": "/sdcard/spiders/j1618827112.jar"
   },
   {
@@ -1868,16 +1847,6 @@
    "level": "A-slow",
    "ms": 18179,
    "jar": "/sdcard/spiders/ja909ed2ce040.jar"
-  },
-  {
-   "key": "布布追剧",
-   "name": "布布追剧",
-   "api": "https://clun.top/py/bubuzhuiju.py",
-   "type": 3,
-   "searchable": 1,
-   "quickSearch": 1,
-   "level": "Y",
-   "ms": 18658
   },
   {
    "key": "丫丫资源网采集",
