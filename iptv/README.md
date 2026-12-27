@@ -51,9 +51,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/modis645/tvbox-scr/main/i
 
 四条硬指标，缺一不录。
 
-### 3.1 分辨率：1920×1080 硬门槛
+### 3.1 分辨率：实测不低于 1920×1080
 
-逐路用 ffprobe 读 `stream.width/height`，只认 `1920,1080`。缺一像素都不收，也不接受"标称 4K 实际 1080p"这类虚标。
+逐路用 ffprobe 读 `stream.width/height`，**只认实测值，不采信上游标称**。合格线是**实测不低于 1920×1080**：实测 1080p 收，实测 4K 也收，标称 4K 而实测 1080p 的同样收——虚标不构成淘汰理由，画质达标就留。实测低于 1080p 的一律不收。
 
 据此剔除 5 路：
 
